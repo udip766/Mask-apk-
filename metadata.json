@@ -1,0 +1,6 @@
+{
+  "name": "Mask App",
+  "description": "Ad-free private app lock by Udipth S with fingerprint, face unlock, PIN protection, mandatory security updates, and real-time monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

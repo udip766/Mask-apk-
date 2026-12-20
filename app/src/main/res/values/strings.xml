@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Mask App</string>
+    <string name="developer_name">Udipth S</string>
+    <string name="developer_credit">Developed by Udipth S</string>
+    <string name="notification_channel_name">Mask App Protection</string>
+    <string name="notification_channel_desc">Keeps Mask App active to guard your locked apps in real time.</string>
+    <string name="notification_title">Mask App Shield Active</string>
+    <string name="notification_text_template">Protecting %1$d apps with biometric and PIN security</string>
+    <string name="hidden_notification_channel_name">Hidden Notifications</string>
+    <string name="hidden_notification_channel_desc">Displays masked privacy alerts when locked apps receive notifications.</string>
+    <string name="hidden_notification_message">Notification is hidden by Mask App</string>
+    <string name="biometric_prompt_title">Unlock %1$s</string>
+    <string name="biometric_prompt_subtitle">Verify with fingerprint or face unlock</string>
+    <string name="biometric_prompt_negative">Use PIN</string>
+    <string name="biometric_vault_title">Unlock Mask App</string>
+    <string name="biometric_vault_subtitle">Authenticate to manage your locked apps</string>
+    <string name="mandatory_update_title">Mandatory Update Available</string>
+    <string name="mandatory_update_badge">MANDATORY UPDATE</string>
+</resources>
