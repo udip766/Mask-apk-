@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Mask App</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #222; }
+    h1 { font-size: 1.8em; }
+    h2 { font-size: 1.2em; margin-top: 1.5em; }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy for Mask App</h1>
+<p><strong>Last updated:</strong> December 21, 2026</p>
+
+<p>Mask App ("the app") is developed by UDIPTH S. This policy explains what information the app handles and how it is used. If you have questions, contact us at <a href="mailto:udipthsm@gmail.com">udipthsm@gmail.com</a>.</p>
+
+<h2>1. Information We Collect</h2>
+<p>Mask App does not collect, transmit, or sell your personal information. All data the app uses, including your PIN, your list of locked apps, your settings, and any hidden notifications saved to the private vault, is stored only on your device. [CONFIRM: the app makes no network requests and sends no data to any server.]</p>
+
+<h2>2. Permissions and How They Are Used</h2>
+<p>The app requests certain Android permissions only to provide its features:</p>
+<ul>
+  <li><strong>Biometric authentication (fingerprint and face unlock):</strong> used to verify you when unlocking the app or a locked app. Your biometric data is handled by your device's system and is never accessed or stored by Mask App.</li>
+  <li><strong>Notification access:</strong> used to hide notifications from locked apps, replacing them with a generic message and saving the originals in your private vault on the device.</li>
+  <li><strong>Accessibility or usage access:</strong> used to detect when a locked app is opened so the lock screen can be shown. [CONFIRM: describe exactly what your code reads, for example only the package name of the app being opened.]</li>
+  <li><strong>Display over other apps:</strong> used to show the lock screen on top of a locked app.</li>
+</ul>
+
+<h2>3. Data Storage and Security</h2>
+<p>Data is stored locally on your device and is not uploaded to any server. You can remove all app data at any time by clearing the app's data in your device settings or by uninstalling the app.</p>
+
+<h2>4. Sharing of Information</h2>
+<p>We do not share, sell, rent, or trade any information with third parties. [CONFIRM: the app contains no advertising, analytics, or crash-reporting services. If any are added, this section must list them.]</p>
+
+<h2>5. Children's Privacy</h2>
+<p>Mask App is not directed at children under the age of 13, and we do not knowingly collect information from children.</p>
+
+<h2>6. Changes to This Policy</h2>
+<p>We may update this policy from time to time. Any changes will be posted on this page with a new "Last updated" date.</p>
+
+<h2>7. Contact Us</h2>
+<p>If you have questions about this privacy policy, contact:<br>
+UDIPTH S<br>
+Email: <a href="mailto:udipthsm@gmail.com">udipthsm@gmail.com</a></p>
+
+</body>
+</html>
